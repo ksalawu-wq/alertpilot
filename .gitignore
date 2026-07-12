@@ -1,0 +1,18 @@
+# API keys and database
+backend/.env
+backend/alertpilot.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Visual Studio
+.vs/
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# OS
+.DS_Store
